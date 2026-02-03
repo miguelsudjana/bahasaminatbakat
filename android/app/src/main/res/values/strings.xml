@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MinaBahasa</string>
+    <string name="title_activity_main">MinaBahasa</string>
+    <string name="package_name">com.bahasaminabakat.app</string>
+    <string name="custom_url_scheme">com.bahasaminabakat.app</string>
+</resources>

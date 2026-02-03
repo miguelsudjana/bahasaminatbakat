@@ -1,0 +1,48 @@
+import React from 'react';
+import {
+    BookOpen,
+    PenTool,
+    Mic,
+    Search,
+    FileText,
+    ChevronRight,
+    RefreshCcw,
+    CheckCircle,
+    Award,
+    Brain,
+    ArrowLeft,
+    Moon,
+    Sun,
+    Settings,
+    Plus,
+    Trash,
+    Users,
+    Lock,
+    Upload,
+    Download,
+    FileSpreadsheet
+} from 'lucide-react';
+
+export {
+    BookOpen,
+    PenTool,
+    Mic,
+    Search,
+    FileText,
+    ChevronRight,
+    RefreshCcw,
+    CheckCircle,
+    Award,
+    Brain,
+    ArrowLeft,
+    Moon,
+    Sun,
+    Settings,
+    Plus,
+    Trash,
+    Users,
+    Lock,
+    Upload,
+    Download,
+    FileSpreadsheet
+};
